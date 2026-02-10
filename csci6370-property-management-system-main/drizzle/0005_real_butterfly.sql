@@ -1,0 +1,2 @@
+CREATE TYPE "public"."property_type" AS ENUM('apartment', 'house', 'condo', 'townhouse');--> statement-breakpoint
+ALTER TABLE "properties" ADD COLUMN "type" "property_type" DEFAULT 'apartment' NOT NULL;
